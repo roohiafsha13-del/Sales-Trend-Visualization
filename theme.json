@@ -1,0 +1,17 @@
+
+{
+  "name": "Pantone Earthy Editorial",
+  "dataColors": [
+    "#4D0E12",
+    "#A5BCD6",
+    "#4A2E27",
+    "#F5EFC6",
+    "#231815",
+    "#75899F",
+    "#9B7565",
+    "#C4A98A"
+  ],
+  "background": "#F5EFC6",
+  "foreground": "#231815",
+  "tableAccent": "#4D0E12"
+}
